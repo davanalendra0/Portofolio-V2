@@ -546,11 +546,26 @@ body {
     color: #a1a1aa;
 }
 
-.card h2 {
+.card h3 {
     font-family: "Inter", sans-serif;
     font-size: 13px;
     font-weight: 600;
     color: white;
+}
+
+.card h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+
+.info-cards .card:nth-child(2) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .cta-buttons {
@@ -2153,10 +2168,19 @@ body {
     text-align: justify;
 }
 
+/* Footer entri: tag skill (kiri) + tombol sertifikat (kanan) */
+.job-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+/* Maksimal 5 tag per baris, sisanya turun ke bawah */
 .job-tech-tags {
     font-family: monospace;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(5, max-content);
     gap: 8px;
 }
 
@@ -2167,6 +2191,47 @@ body {
     padding: 4px 12px;
     border-radius: 15px;
     font-size: 11px;
+}
+
+/* Tombol sertifikat */
+.job-cert-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    font-family: monospace;
+    font-size: 11px;
+    line-height: 1.5;
+    padding: 4px 12px;
+    color: var(--neon);
+    background: transparent;
+    border: 1px solid rgba(var(--neon-rgb), 0.55);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.job-cert-btn:hover {
+    background: rgba(var(--neon-rgb), 0.14);
+    box-shadow: 0 0 12px rgba(var(--neon-rgb), 0.25);
+}
+
+.job-cert-btn:focus-visible {
+    outline: 2px solid var(--neon);
+    outline-offset: 2px;
+}
+
+/* Layar kecil: tag mengalir bebas, tombol turun ke kiri */
+@media (max-width: 768px) {
+    .job-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .job-tech-tags {
+        display: flex;
+        flex-wrap: wrap;
+    }
 }
 
 .job-status-inactive {

@@ -218,6 +218,24 @@ detailLink.href = file;
     });
 });
 
+document.querySelectorAll(".job-cert-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const d = btn.dataset;
+
+        document.getElementById("detailTitle").textContent = d.title;
+        document.getElementById("detailIssuer").textContent = d.issuer;
+        document.getElementById("detailIssued").textContent = d.issued;
+        document.getElementById("detailExpire").textContent = d.expire;
+        document.getElementById("detailCredential").textContent = d.credential;
+        document.getElementById("detailDesc").textContent = d.desc;
+        document.getElementById("detailLink").href = d.file;
+
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+        if (header) header.style.display = "none";
+    });
+});
+
 function closeModal(){
     modal.classList.remove("active");
     document.body.style.overflow = "auto";
