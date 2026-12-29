@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="../asset/img/logo.png">
+    <link rel="stylesheet" href="../styles/project.css">
+    <title>Green Daydream - Project</title>
+</head>
+<body>
+
+        <header class="header">
+        <div class="header-left">
+            <a href="../index.html" class="logo">
+                <img src="../asset/img/logo.png" alt="Dava Logo">
+            </a>
+        </div>
+
+        <nav class="nav header-center" id="navMenu">
+            <a href="../index.html#about" data-text="about"><span>about</span></a>
+            <a href="../index.html#skills" data-text="skills"><span>skills</span></a>
+            <a href="projects.html" data-text="projects"><span>projects</span></a>
+            <a href="../index.html#experience" data-text="experience"><span>experience</span></a>
+        </nav>
+
+        <div class="header-right">
+            <div class="lang">
+                <button class="lang-btn" id="langBtn">
+                    🌐<span id="currentLang">EN</span>
+                    <span class="arrow">▾</span>
+                </button>
+
+                <div class="lang-dropdown" id="langDropdown">
+                    <div class="lang-item active" data-lang="en">
+                        <span>US</span>
+                        <strong>English</strong>
+                        <span>EN</span>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="b-side.html" class="b-side-btn ripple-btn">
+                <span class="label">B - SIDE</span>
+                <span class="ripple"></span>
+            </a>
+        </div>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="b-side.html" class="b-sidee">B - SIDE</a>
+    </div>
+
+    <section class="project-detail container">
+        <!-- Back Button -->
+        <a href="projects.html" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 18l-6-6 6-6"/>
+            </svg>
+            Back to Projects
+        </a>
+
+        <!-- Title -->
+        <h1 class="project-title">
+            ResepKita
+        </h1>
+
+        <!-- Description -->
+        <p class="project-description">
+            Public food and drink recipe catalog with combined search, pagination, and a password-only admin area for atomic recipe and category management.
+        </p>
+
+        <!-- Project Image -->
+        <div class="project-image">
+            <img src="../asset/img/project15.png" alt="">
+        </div>
+        <div class="project-buttons">
+            <a href="https://github.com/davanalendra0/Web-ResepKita"
+                target="_blank"
+                class="repo-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                </svg>
+                View Repository
+            </a>
+            <a href="https://resep-dn.vercel.app/"
+                target="_blank"
+                class="live-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7"/>
+                    <path d="M7 7h10v10"/>
+                </svg>
+                Live Website
+            </a>
+        </div>
+    </section>
+
+    <section class="project-content container">
+
+        <!-- LEFT -->
+        <div class="content-left">
+            <h2>Project Overview</h2>
+            <p>
+                ResepKita is a modular monolith recipe catalog web application that presents food and drink recipes in a clean, account free browsing experience paired with a centralized admin workspace.
+            </p>
+            <ul>
+                <li>
+                    <strong>Project Type</strong> : Food and drink recipe catalog web application
+                </li>
+                <li>
+                    <strong>Target Users</strong> : Visitors browsing recipes without an account, and admins managing content
+                </li>
+                <li>
+                    <strong>Main Goal</strong> : Provide open recipe discovery with search, pagination, and structured category filtering alongside safe admin management
+                </li>
+                <li>
+                    <strong>Solution</strong> : A Next.js App Router and Supabase web app combining public catalog views with a password only admin area for atomic recipe and category updates
+                </li>
+            </ul>
+
+            <h2>Background & Motivation</h2>
+            <p>
+                Reading recipes often forces unnecessary sign ups or mixes unrelated categories together.
+            </p>
+            <p>
+                ResepKita was built to keep public exploration frictionless while enforcing strict data rules behind the scenes.
+            </p>
+            <p>
+                Through this project, I also practiced :
+            </p>
+            <ul>
+                <li>
+                    Structuring combined search, pagination, and conditional category filters
+                </li>
+                <li>
+                    Enforcing domain rules such as drink items staying without a category
+                </li>
+                <li>
+                    Securing PostgreSQL data with Row Level Security and server side authorization
+                </li>
+            </ul>
+
+            <h2>Key Features</h2>
+            <ul>
+                <li>
+                    Public recipe catalog sorted by newest first with pagination and /resep/[slug] detail pages
+                </li>
+                <li>
+                    Combined search on submit or Enter, type filtering (food or drink), and food only category filters that hide and reset for drinks
+                </li>
+                <li>
+                    Admin recipe management to create, edit, and delete recipes with structured ingredients, measurements, and numbered steps in a single transaction
+                </li>
+                <li>
+                    Parent and child categories with ON DELETE SET NULL behavior so deleting a category preserves recipes and promotes subcategories
+                </li>
+                <li>
+                    Password only admin login using a server side admin email, cookie backed SSR sessions, and app_metadata.role = admin validation
+                </li>
+                <li>
+                    Layered security with RLS across all PostgreSQL tables, server checks, generic auth errors, responsive layouts, basic SEO, and index protection for admin routes
+                </li>
+            </ul>
+
+            <h2>How It Works (Technical Implementation)</h2>
+            <p>
+                Visitors open / to browse and filter the catalog or inspect individual recipes at /resep/[slug], while admins sign in at /admin/login to access /admin, /admin/resep, /admin/resep/tambah, /admin/resep/[id]/edit, and /admin/kategori.
+            </p>
+            <p>
+                Saving a recipe together with its ingredients and steps runs as a single atomic transaction (via PostgreSQL RPC or equivalent), and deleting a recipe cascades to its ingredients and steps.
+            </p>
+            <p>
+                Built with Next.js App Router, React, TypeScript, Tailwind CSS, Supabase Auth, @supabase/ssr, Supabase JS, Supabase CLI, and SQL migrations, the app keeps validation aligned from UI actions down to the database.
+            </p>
+
+            <h2>Challenges & What I Learned</h2>
+            <p>
+                One of the main challenges was keeping filter states predictable when switching between food and drink items, including automatically hiding and resetting food categories for drinks.
+            </p>
+            <p>
+                Another challenge was protecting mutations and hierarchical categories without leaving orphaned records or exposing sensitive auth details.
+            </p>
+            <p>
+                From this project, I learned:
+            </p>
+            <ul>
+                <li>
+                    How to design atomic database transactions for multi part entities
+                </li>
+                <li>
+                    How to model ON DELETE SET NULL category hierarchies safely
+                </li>
+                <li>
+                    How to combine SSR cookie sessions, RLS, and route protection in Next.js
+                </li>
+            </ul>
+
+            <h2>Why This Project Matters</h2>
+            <p>
+                ResepKita shows my ability to build beyond static UI mockups by pairing clean catalog UX with strict relational invariants. It demonstrates :
+            </p>
+            <ul>
+                <li>
+                    End to end ownership of public and admin routes
+                </li>
+                <li>
+                    Practical database integrity using PostgreSQL constraints, cascades, and RLS
+                </li>
+                <li>
+                    Thoughtful trade offs like direct publishing without a draft mode
+                </li>
+            </ul>
+
+            <h2>Future Improvements and Conclusion</h2>
+            <p><strong>Future Improvements</strong></p>
+            <ul>
+                <li>
+                    Expand recipe detail metadata if needed beyond the current minimal /resep/[slug] scope
+                </li>
+                <li>
+                    Add richer media handling while keeping catalog loading fast
+                </li>
+                <li>
+                    Audit edge cases in bulk category reorganization and admin workflows
+                </li>
+            </ul>
+            <p><strong>Conclusion</strong></p>
+            <p>
+                This project helped me practice building a reliable, full stack recipe catalog with clear boundaries between public reading and protected administration.
+            </p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="content-right">
+            <div class="sticky-box">
+
+                <div class="info-block">
+                    <h3>Published Date</h3>
+                    <p>December 28, 2026</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Technologies</h3>
+                    <div class="tech-list">
+                        <span class="tech-item">
+                            <img src="../asset/icons/react.svg" alt="">
+                            React
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/tailwind.svg" alt="">
+                            Tailwind CSS
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/typescript.svg" alt="">
+                            Typescript
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/nextjs.svg" alt="">
+                            Vite
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/supabase.svg" alt="">
+                            React Router
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/sqlmigrations.svg" alt="">
+                            Dexie
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/git.svg" alt="">
+                            GitHub
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/github.svg" alt="">
+                            GitHub
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="brand">
+                <img src="../asset/img/logo.png" alt="" class="ft-logo">
+
+                <div class="socials">
+                    <a href="mailto:davanalendra2@gmail.com" target="_blank">
+                        <img src="../asset/icons/gmail.svg" alt="">
+                    </a>
+                    <a href="https://github.com/davanalendra0" target="_blank">
+                        <img src="../asset/icons/github.svg" alt="">
+                    </a>
+                    <a href="https://discord.com/users/iamvendral" target="_blank">
+                        <img src="../asset/icons/discord.svg" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4>The Website</h4>
+                <ul>
+                    <li><a href="../index.html#">Home</a></li>
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../index.html#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 15-6-6-6 6"/>
+            </svg>
+        </button>
+
+        <div class="copyright">
+            © 2026 Dava Nalendra
+        </div>
+    </footer>
+
+    <script src="../js/project.js"></script>
+</body>
+</html>

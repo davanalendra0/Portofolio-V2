@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="../asset/img/logo.png">
+    <link rel="stylesheet" href="../styles/project.css">
+    <title>Green Daydream - Project</title>
+</head>
+<body>
+
+        <header class="header">
+        <div class="header-left">
+            <a href="../index.html" class="logo">
+                <img src="../asset/img/logo.png" alt="Dava Logo">
+            </a>
+        </div>
+
+        <nav class="nav header-center" id="navMenu">
+            <a href="../index.html#about" data-text="about"><span>about</span></a>
+            <a href="../index.html#skills" data-text="skills"><span>skills</span></a>
+            <a href="projects.html" data-text="projects"><span>projects</span></a>
+            <a href="../index.html#experience" data-text="experience"><span>experience</span></a>
+        </nav>
+
+        <div class="header-right">
+            <div class="lang">
+                <button class="lang-btn" id="langBtn">
+                    🌐<span id="currentLang">EN</span>
+                    <span class="arrow">▾</span>
+                </button>
+
+                <div class="lang-dropdown" id="langDropdown">
+                    <div class="lang-item active" data-lang="en">
+                        <span>US</span>
+                        <strong>English</strong>
+                        <span>EN</span>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="b-side.html" class="b-side-btn ripple-btn">
+                <span class="label">B - SIDE</span>
+                <span class="ripple"></span>
+            </a>
+        </div>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="b-side.html" class="b-sidee">B - SIDE</a>
+    </div>
+
+    <section class="project-detail container">
+        <!-- Back Button -->
+        <a href="projects.html" class="back-link">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 18l-6-6 6-6"/>
+            </svg>
+            Back to Projects
+        </a>
+
+        <!-- Title -->
+        <h1 class="project-title">
+            FocusFlow
+        </h1>
+
+        <!-- Description -->
+        <p class="project-description">
+            Local-first productivity workspace combining a Pomodoro timer and a to-do list with browser-stored recovery and backups.
+        </p>
+
+        <!-- Project Image -->
+        <div class="project-image">
+            <img src="../asset/img/project14.png" alt="">
+        </div>
+        <div class="project-buttons">
+            <a href="https://github.com/davanalendra0/Web-FocusFlow"
+                target="_blank"
+                class="repo-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                </svg>
+                View Repository
+            </a>
+            <a href="https://pomodoro-task-dn.vercel.app/"
+                target="_blank"
+                class="live-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7"/>
+                    <path d="M7 7h10v10"/>
+                </svg>
+                Live Website
+            </a>
+        </div>
+    </section>
+
+    <section class="project-content container">
+
+        <!-- LEFT -->
+        <div class="content-left">
+            <h2>Project Overview</h2>
+            <p>
+                FocusFlow is a local-first productivity web application that combines a Pomodoro timer and a task management workspace in a single browser-based platform.
+                Users can operate either tool independently or link tasks directly to focus sessions without creating an account or relying on a backend.
+            </p>
+            <ul>
+                <li>
+                    <strong>Project Type</strong> : Local-first productivity web application (Pomodoro timer & to-do list)
+                </li>
+                <li>
+                    <strong>Target Users</strong> : Individuals, students, and professionals looking for distraction-free focus and task tracking
+                </li>
+                <li>
+                    <strong>Main Goal</strong> : Unify timeboxing and task management with persistent local storage and session recovery
+                </li>
+                <li>
+                    <strong>Solution</strong> : A dark-only, responsive single-page app built with React, TypeScript, Vite, Tailwind CSS, React Router, Context/useReducer, and Dexie.js (IndexedDB), deployed at https://pomodoro-task-dn.vercel.app/
+                </li>
+            </ul>
+
+            <h2>Background & Motivation</h2>
+            <p>
+                Many productivity workflows split time tracking and task lists across separate tools or require cloud accounts that add friction.
+            </p>
+            <p>
+                FocusFlow was built to explore how a local-first architecture can keep personal data private in IndexedDB while still delivering multi-view navigation, reliable timer state, and recovery safeguards.
+            </p>
+            <p>
+                Through this project, the focus was on practicing:
+            </p>
+            <ul>
+                <li>
+                    Combining stateful timer logic with CRUD task workflows in one workspace
+                </li>
+                <li>
+                    Designing client-side persistence and backup/restore flows with IndexedDB
+                </li>
+                <li>
+                    Structuring clean multi-route interfaces for dark-mode productivity tools
+                </li>
+            </ul>
+
+            <h2>Key Features</h2>
+            <ul>
+                <li>
+                    Pomodoro timer controls (Start, Pause, Resume, Reset, and Skip) with four customizable presets (Classic 25/5/15, Extended Focus 50/10/30, Short Focus 15/3/10, Deep Work 90/10/20; long break every four sessions by default)
+                </li>
+                <li>
+                    Full task management (create, edit, delete, search, filter, sort, categories, priorities, due dates) plus completed-task history
+                </li>
+                <li>
+                    Dedicated routes for Dashboard (/), side-by-side Focus (/focus), standalone Timer (/timer), Tasks (/tasks), and Settings (/settings)
+                </li>
+                <li>
+                    Separate auto-start settings for focus sessions and breaks
+                </li>
+                <li>
+                    Timer recovery after reloads or browser restarts, automatic local backups with confirmed restore, and single-tab timer control
+                </li>
+                <li>
+                    Responsive, dark-only UI with zero required environment variables
+                </li>
+            </ul>
+
+            <h2>How It Works (Technical Implementation)</h2>
+            <p>
+                When users open FocusFlow, React Router directs them across the Dashboard, Focus, Timer, Tasks, and Settings views while React Context with useReducer coordinates application state.
+            </p>
+            <p>
+                Starting a session snapshots the timer configuration, and only completed focus sessions count toward statistics, skipped sessions are excluded.
+            </p>
+            <p>
+                Dexie.js persists tasks, history, and separate local backups in IndexedDB without cloud sync.
+            </p>
+            <p>
+                Single-tab control restricts timer mutations to one active tab at a time, and browser-restart recovery finishes only the session that was running without retroactively playing audio.
+            </p>
+            <p>
+                Restoring a backup returns the timer to an idle state.
+            </p>
+
+            <h2>Challenges & What I Learned</h2>
+            <p>
+                Key technical constraints came from browser-side execution rather than server infrastructure:
+            </p>
+            <p>
+                Handling audio autoplay restrictions (sound may require an initial user click)
+            </p>
+            <p>
+                Accounting for real-time drift when a browser is closed or the system clock changes
+            </p>
+            <p>
+                Explaining local backup boundaries clearly, since IndexedDB backups do not protect against cleared browser data or lost profiles/devices
+            </p>
+            <p>
+                From this project, I learned:
+            </p>
+            <ul>
+                <li>
+                    How to architect local-first state and IndexedDB persistence with Dexie.js
+                </li>
+                <li>
+                    Designing deterministic recovery and restore rules for client-side timers
+                </li>
+                <li>
+                    Organizing multi-view productivity features without cluttering the interface
+                </li>
+            </ul>
+
+            <h2>Why This Project Matters</h2>
+            <p>
+                FocusFlow demonstrates the ability to ship a complete, privacy-respecting client-side application with clear trade-offs and documentation (PRD, system design, architecture, ERD, and UI/UX specs).
+                It highlights practical frontend engineering across state reducers, local storage reliability, and responsive dark-mode UI
+            </p>
+
+            <h2>Future Improvements and Conclusion</h2>
+            <p><strong>Future Improvements</strong></p>
+            <ul>
+                <li>
+                    Optional encrypted cloud sync or exportable file backups beyond browser-scoped IndexedDB
+                </li>
+                <li>
+                    Richer notification fallbacks and audio cue customization within browser autoplay limits
+                </li>
+                <li>
+                    Deeper analytics on category-level focus trends and task completion velocity
+                </li>
+                <li>
+                    Keyboard shortcuts and drag-and-drop task prioritization on /focus and /tasks
+                </li>
+            </ul>
+            <p><strong>Conclusion</strong></p>
+            <p>
+                FocusFlow shows that a zero-backend web app can still deliver structured planning, resilient timer recovery, and a cohesive workspace.
+                It reinforced how thoughtful state rules and transparent limitations make local-first software trustworthy
+            </p>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="content-right">
+            <div class="sticky-box">
+
+                <div class="info-block">
+                    <h3>Published Date</h3>
+                    <p>December 25, 2026</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Technologies</h3>
+                    <div class="tech-list">
+                        <span class="tech-item">
+                            <img src="../asset/icons/html.svg" alt="">
+                            HTML
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/tailwind.svg" alt="">
+                            Tailwind CSS
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/typescript.svg" alt="">
+                            Typescript
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/react.svg" alt="">
+                            React
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/vite.svg" alt="">
+                            Vite
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/reactrouter.svg" alt="">
+                            React Router
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/dexiejs.svg" alt="">
+                            Dexie
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/lucidereact.svg" alt="">
+                            Lucide React
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/git.svg" alt="">
+                            GitHub
+                        </span>
+                        <span class="tech-item">
+                            <img src="../asset/icons/github.svg" alt="">
+                            GitHub
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="brand">
+                <img src="../asset/img/logo.png" alt="" class="ft-logo">
+
+                <div class="socials">
+                    <a href="mailto:davanalendra2@gmail.com" target="_blank">
+                        <img src="../asset/icons/gmail.svg" alt="">
+                    </a>
+                    <a href="https://github.com/davanalendra0" target="_blank">
+                        <img src="../asset/icons/github.svg" alt="">
+                    </a>
+                    <a href="https://discord.com/users/iamvendral" target="_blank">
+                        <img src="../asset/icons/discord.svg" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4>The Website</h4>
+                <ul>
+                    <li><a href="../index.html#">Home</a></li>
+                    <li><a href="../index.html#about">About</a></li>
+                    <li><a href="../index.html#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 15-6-6-6 6"/>
+            </svg>
+        </button>
+
+        <div class="copyright">
+            © 2026 Dava Nalendra
+        </div>
+    </footer>
+
+    <script src="../js/project.js"></script>
+</body>
+</html>
